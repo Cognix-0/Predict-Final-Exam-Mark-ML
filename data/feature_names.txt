@@ -1,0 +1,9 @@
+Study_Hours_per_Week
+Attendance_Rate
+Past_Exam_Scores
+Gender_Male
+Parental_Education_Level_High School
+Parental_Education_Level_Masters
+Parental_Education_Level_PhD
+Internet_Access_at_Home_Yes
+Extracurricular_Activities_Yes

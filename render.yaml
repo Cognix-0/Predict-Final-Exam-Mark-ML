@@ -1,0 +1,15 @@
+services:
+  # Render Blueprint for FastAPI Backend
+  - type: web
+    name: edupredict-backend
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: MODEL_DIR
+        value: results
+      - key: DATA_DIR
+        value: data
+      - key: CORS_ORIGINS
+        value: "*"
+    autoDeploy: true
